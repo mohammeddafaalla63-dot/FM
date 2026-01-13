@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitman Gym - Where Power Resides</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>FITMAN GYM</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link" data-en="Home" data-ar="الرئيسية">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-en="About Us" data-ar="من نحن">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#membership" class="nav-link" data-en="Membership" data-ar="العضوية">Membership</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#trainers" class="nav-link" data-en="Trainers" data-ar="المدربين">Trainers</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+                </li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en">
+                    <img src="https://flagcdn.com/w20/us.png" alt="English" width="20">
+                </button>
+                <button class="lang-btn" data-lang="ar">
+                    <img src="https://flagcdn.com/w20/sd.png" alt="Arabic" width="20">
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-en="FITMAN: WHERE POWER RESIDES" data-ar="فيتمان: حيث تكمن القوة">FITMAN: WHERE POWER RESIDES</h1>
+            <p class="hero-subtitle" data-en="Transform Your Body. Unleash Your Strength." data-ar="حول جسمك. أطلق قوتك.">Transform Your Body. Unleash Your Strength.</p>
+            <button class="cta-button" data-en="START YOUR JOURNEY" data-ar="ابدأ رحلتك">START YOUR JOURNEY</button>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-en="WHO WE ARE" data-ar="من نحن">WHO WE ARE</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-en="With 15 years of experience in men's fitness and bodybuilding, Fitman Gym stands as the premier destination for serious athletes. Our certified professional trainers hold international coaching certifications and have earned multiple fitness awards. We specialize in strength training, muscle building, and transforming dedication into results." 
+                       data-ar="مع 15 عامًا من الخبرة في اللياقة البدنية وكمال الأجسام للرجال، يقف نادي فيتمان كوجهة رائدة للرياضيين الجادين. يحمل مدربونا المحترفون المعتمدون شهادات تدريب دولية وحصلوا على جوائز لياقة متعددة. نحن متخصصون في تدريب القوة وبناء العضلات وتحويل التفاني إلى نتائج.">
+                        With 15 years of experience in men's fitness and bodybuilding, Fitman Gym stands as the premier destination for serious athletes. Our certified professional trainers hold international coaching certifications and have earned multiple fitness awards. We specialize in strength training, muscle building, and transforming dedication into results.
+                    </p>
+                    <div class="highlight-boxes">
+                        <div class="highlight-box">
+                            <i class="fas fa-trophy"></i>
+                            <h3 data-en="15+ YEARS EXPERIENCE" data-ar="15+ سنة خبرة">15+ YEARS EXPERIENCE</h3>
+                        </div>
+                        <div class="highlight-box">
+                            <i class="fas fa-certificate"></i>
+                            <h3 data-en="CERTIFIED TRAINERS" data-ar="مدربين معتمدين">CERTIFIED TRAINERS</h3>
+                        </div>
+                        <div class="highlight-box">
+                            <i class="fas fa-medal"></i>
+                            <h3 data-en="AWARD-WINNING FACILITY" data-ar="منشأة حائزة على جوائز">AWARD-WINNING FACILITY</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Gym Equipment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Membership Section -->
+    <section id="membership" class="membership">
+        <div class="container">
+            <h2 class="section-title" data-en="MEMBERSHIP PLANS" data-ar="خطط العضوية">MEMBERSHIP PLANS</h2>
+            <div class="pricing-cards">
+                <!-- Bronze Package -->
+                <div class="pricing-card">
+                    <h3 class="package-title" data-en="BRONZE" data-ar="البرونزية">BRONZE</h3>
+                    <div class="package-price">
+                        <span class="price" data-en="40,000 SDG" data-ar="40,000 جنيه">40,000 SDG</span>
+                        <span class="period" data-en="/Month" data-ar="/شهر">/Month</span>
+                    </div>
+                    <ul class="package-features">
+                        <li data-en="3 Days/Week Access" data-ar="دخول 3 أيام/أسبوع">3 Days/Week Access</li>
+                        <li data-en="Self-Training" data-ar="تدريب ذاتي">Self-Training</li>
+                        <li data-en="Basic Equipment Access" data-ar="الوصول إلى المعدات الأساسية">Basic Equipment Access</li>
+                    </ul>
+                    <button class="package-button" data-en="CHOOSE PLAN" data-ar="اختر الخطة">CHOOSE PLAN</button>
+                </div>
+
+                <!-- Silver Package (Popular) -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge" data-en="MOST POPULAR" data-ar="الأكثر شعبية">MOST POPULAR</div>
+                    <h3 class="package-title" data-en="SILVER" data-ar="الفضية">SILVER</h3>
+                    <div class="package-price">
+                        <span class="price" data-en="50,000 SDG" data-ar="50,000 جنيه">50,000 SDG</span>
+                        <span class="period" data-en="/Month" data-ar="/شهر">/Month</span>
+                    </div>
+                    <ul class="package-features">
+                        <li data-en="4 Days/Week Access" data-ar="دخول 4 أيام/أسبوع">4 Days/Week Access</li>
+                        <li data-en="Personal Trainer Included" data-ar="مدرب شخصي مشمول">Personal Trainer Included</li>
+                        <li data-en="Premium Equipment Access" data-ar="الوصول إلى المعدات المتميزة">Premium Equipment Access</li>
+                    </ul>
+                    <button class="package-button popular-btn" data-en="CHOOSE PLAN" data-ar="اختر الخطة">CHOOSE PLAN</button>
+                </div>
+
+                <!-- Gold Package -->
+                <div class="pricing-card">
+                    <h3 class="package-title" data-en="GOLD" data-ar="الذهبية">GOLD</h3>
+                    <div class="package-price">
+                        <span class="price" data-en="60,000 SDG" data-ar="60,000 جنيه">60,000 SDG</span>
+                        <span class="period" data-en="/Month" data-ar="/شهر">/Month</span>
+                    </div>
+                    <ul class="package-features">
+                        <li data-en="Unlimited Access (Full Week)" data-ar="دخول غير محدود (أسبوع كامل)">Unlimited Access (Full Week)</li>
+                        <li data-en="Free Specialized Coaching" data-ar="تدريب متخصص مجاني">Free Specialized Coaching</li>
+                        <li data-en="VIP Locker Room" data-ar="غرفة خزائن VIP">VIP Locker Room</li>
+                        <li data-en="Nutrition Consultation" data-ar="استشارة تغذية">Nutrition Consultation</li>
+                    </ul>
+                    <button class="package-button" data-en="CHOOSE PLAN" data-ar="اختر الخطة">CHOOSE PLAN</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers">
+        <div class="container">
+            <h2 class="section-title" data-en="MEET OUR EXPERTS" data-ar="تعرف على خبرائنا">MEET OUR EXPERTS</h2>
+            <div class="trainer-cards">
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Coach Ahmed">
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name" data-en="COACH AHMED" data-ar="المدرب أحمد">COACH AHMED</h3>
+                        <p class="trainer-specialty" data-en="Strength Training Specialist" data-ar="أخصائي تدريب القوة">Strength Training Specialist</p>
+                        <p class="trainer-description" data-en="Certified bodybuilding coach with 10+ years experience" data-ar="مدرب كمال أجسام معتمد مع أكثر من 10 سنوات خبرة">Certified bodybuilding coach with 10+ years experience</p>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Coach Mohammed">
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name" data-en="COACH MOHAMMED" data-ar="المدرب محمد">COACH MOHAMMED</h3>
+                        <p class="trainer-specialty" data-en="Strength Training Specialist" data-ar="أخصائي تدريب القوة">Strength Training Specialist</p>
+                        <p class="trainer-description" data-en="Certified bodybuilding coach with 10+ years experience" data-ar="مدرب كمال أجسام معتمد مع أكثر من 10 سنوات خبرة">Certified bodybuilding coach with 10+ years experience</p>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Coach Hassan">
+                    </div>
+                    <div class="trainer-info">
+                        <h3 class="trainer-name" data-en="COACH HASSAN" data-ar="المدرب حسن">COACH HASSAN</h3>
+                        <p class="trainer-specialty" data-en="Strength Training Specialist" data-ar="أخصائي تدريب القوة">Strength Training Specialist</p>
+                        <p class="trainer-description" data-en="Certified bodybuilding coach with 10+ years experience" data-ar="مدرب كمال أجسام معتمد مع أكثر من 10 سنوات خبرة">Certified bodybuilding coach with 10+ years experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-en="WHAT OUR MEMBERS SAY" data-ar="ماذا يقول أعضاؤنا">WHAT OUR MEMBERS SAY</h2>
+            <div class="testimonial-slider">
+                <button class="slider-arrow left-arrow" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="testimonial-container">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="Fitman Gym transformed my life! The trainers are professional and the equipment is top-notch. I've gained 15kg of muscle in 6 months!" data-ar="نادي فيتمان غير حياتي! المدربون محترفون والمعدات من الدرجة الأولى. اكتسبت 15 كجم من العضلات في 6 أشهر!">Fitman Gym transformed my life! The trainers are professional and the equipment is top-notch. I've gained 15kg of muscle in 6 months!</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="Member">
+                            <h4 data-en="OMAR KHALID" data-ar="عمر خالد">OMAR KHALID</h4>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="Best gym in the city! The atmosphere is motivating and the coaches really care about your progress. Highly recommended!" data-ar="أفضل نادي في المدينة! الجو محفز والمدربون يهتمون حقًا بتقدمك. أوصي به بشدة!">Best gym in the city! The atmosphere is motivating and the coaches really care about your progress. Highly recommended!</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=33" alt="Member">
+                            <h4 data-en="YOUSSEF AHMED" data-ar="يوسف أحمد">YOUSSEF AHMED</h4>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="Amazing facility with state-of-the-art equipment. The personal training sessions helped me achieve my bodybuilding goals!" data-ar="منشأة رائعة مع معدات حديثة. ساعدتني جلسات التدريب الشخصي على تحقيق أهدافي في كمال الأجسام!">Amazing facility with state-of-the-art equipment. The personal training sessions helped me achieve my bodybuilding goals!</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/100?img=51" alt="Member">
+                            <h4 data-en="KARIM HASSAN" data-ar="كريم حسن">KARIM HASSAN</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-arrow right-arrow" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-en="GET IN TOUCH" data-ar="تواصل معنا">GET IN TOUCH</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-heading" data-en="READY TO START?" data-ar="مستعد للبدء؟">READY TO START?</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+249 123 456 789</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@fitmangym.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span data-en="Khartoum, Sudan" data-ar="الخرطوم، السودان">Khartoum, Sudan</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-media">
+                    <div class="social-icons">
+                        <a href="#" class="social-icon facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon whatsapp pulsing">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-icon email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-divider"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>FITMAN GYM</h3>
+                    <p data-en="Where Power Resides" data-ar="حيث تكمن القوة">Where Power Resides</p>
+                </div>
+                <div class="footer-column">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="#about" data-en="About" data-ar="من نحن">About</a></li>
+                        <li><a href="#membership" data-en="Membership" data-ar="العضوية">Membership</a></li>
+                        <li><a href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-en="Follow Us" data-ar="تابعنا">Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 Fitman Gym. All Rights Reserved." data-ar="© 2024 نادي فيتمان. جميع الحقوق محفوظة.">© 2024 Fitman Gym. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
